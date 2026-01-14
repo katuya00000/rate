@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>わんこにごはん</title>
+  <link rel="preload" as="image" href="./assets/dog_idle.jpg">
+  <link rel="preload" as="image" href="./assets/dog_happy.jpg">
+  <link rel="preload" as="image" href="./assets/dog_cute.jpg">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="game" aria-label="わんこにごはんゲーム"></canvas>
+
+    <div class="hud">
+      <div class="left">
+        <div class="title">わんこにごはん</div>
+        <div class="sub">クリック/タップでフードを落とすだけ</div>
+      </div>
+
+      <div class="right">
+        <div class="pill">
+          <span>スコア</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="pill">
+          <span>ベスト</span>
+          <strong id="best">0</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="meter-wrap" aria-hidden="true">
+      <div class="meter">
+        <div class="meter-fill" id="hungerFill"></div>
+      </div>
+      <div class="meter-label" id="mood">ごきげん</div>
+    </div>
+
+    <div class="help" id="help">
+      <div class="card">
+        <h1>🐶 わんこにごはん</h1>
+        <p>画面を<strong>クリック/タップ</strong>するとフードが落ちます。</p>
+        <p>口に入るとスコアが増えて、満腹ゲージが回復します。</p>
+        <div class="buttons">
+          <button id="startBtn">はじめる</button>
+          <button id="muteBtn" class="ghost">サウンド: ON</button>
+        </div>
+        <small>※ ローカルでも動きます（このフォルダの index.html を開くだけ）</small>
+      </div>
+    </div>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
